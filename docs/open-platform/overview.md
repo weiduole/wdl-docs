@@ -59,9 +59,9 @@ keywords: ["开放平台", "OpenAPI", "私域直播 API"]
 
 ---
 
-官网原文：https://vdol.cn/open?utm_source=github&utm_medium=docs&utm_campaign=wdl-docs
+官网原文：https://vdol.cn/open
 
-了解更多微多乐产品能力与行业方案：https://vdol.cn?utm_source=github&utm_medium=docs&utm_campaign=wdl-docs
+了解更多微多乐产品能力与行业方案：https://vdol.cn
 
 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
