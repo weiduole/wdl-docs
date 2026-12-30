@@ -9,31 +9,15 @@ keywords: ["培训机构直播系统", "招生直播方案", "教培SaaS", "在�
 
 > 课程在线交付、学习码授权、签到答题考核与学员留存，让招生直播真正转化为可追踪的学习结果。
 
-> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free&utm_source=github&utm_medium=docs&utm_campaign=wdl-docs) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
+> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
 ![微多乐合作顾问微信二维码](https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp)
 
 ## 适合谁
 
-职业培训、考证辅导、技能提升机构
-
 ## 常见痛点
 
-课程分发靠人工，学习效果难考核，学员容易流失
-
 ## 微多乐怎么解决
-
-把课程从「人工分发」变成「即开即学」。学员通过网页或 App 直接进入课程；课中签到、答题与学习完成条件可自由组合，作为考核与会员激励的依据；学习数据可统计，续报和复购有据可依。
-
-- 课程在线交付
-
-- 学习码授权
-
-- 签到打卡考核
-
-- 学习数据统计
-
-- 会员权益
 
 ## 落地路径
 
@@ -85,8 +69,8 @@ A：看进房、观看、签到、答题与奖励发放记录，并按组织或�
 
 ## 立即体验与咨询
 
-> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free&utm_source=github&utm_medium=docs&utm_campaign=wdl-docs) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
+> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
 ![微多乐合作顾问微信二维码](https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp)
 
-官网原文：https://vdol.cn/solutions/training/?utm_source=github&utm_medium=docs&utm_campaign=wdl-docs
+官网原文：https://vdol.cn/solutions/training/
