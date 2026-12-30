@@ -4,12 +4,12 @@
 
 微多乐提供私域直播、在线看课、私域 IM / 群聊、会员管理、营销激励与轻电商一体化 SaaS，支持私有化部署、定制开发与 APP 定制。
 
-- **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free&utm_source=github&utm_medium=docs&utm_campaign=wdl-docs)
+- **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free)
 - **商务咨询**：info@vdol.cn ｜ 187-2930-2276（工作日 9:00–18:00）
 
 ![微多乐合作顾问微信二维码](https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp)
 
-> 内容来源于官网 [https://vdol.cn](https://vdol.cn?utm_source=github&utm_medium=docs&utm_campaign=wdl-docs)，具体功能开通范围与价格以官网及商务确认为准。
+> 内容来源于官网 [https://vdol.cn](https://vdol.cn)，具体功能开通范围与价格以官网及商务确认为准。
 
 ## 行业与领域方案（推荐先看）
 
@@ -91,7 +91,7 @@
 
 ## 联系微多乐
 
-官网：https://vdol.cn?utm_source=github&utm_medium=docs&utm_campaign=wdl-docs
+官网：https://vdol.cn
 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
 <sub>私域直播 · 私域带货 · 在线看课 · 私域IM · 私域群聊 · 会员管理 · 门店会员管理 · 门店运营 · 门店私域直播 · 大健康私域直播 · 大健康会销 · 健康讲座直播 · 教培SaaS · 知识付费 · SCRM</sub>
