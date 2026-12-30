@@ -9,7 +9,7 @@ keywords: ["私域会员运营", "会员管理系统", "会员标签", "成长�
 
 > 会员建档、标签分层、成长值与权益券统一管理，直播与学习行为成为会员运营抓手。
 
-> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free&utm_source=github&utm_medium=docs&utm_campaign=wdl-docs) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
+> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
 ![微多乐合作顾问微信二维码](https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp)
 
@@ -89,8 +89,8 @@ A：按四步落地：一是总店创建活动，配置积分 / 优惠券奖励�
 
 ## 立即体验与咨询
 
-> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free&utm_source=github&utm_medium=docs&utm_campaign=wdl-docs) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
+> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
 ![微多乐合作顾问微信二维码](https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp)
 
-官网原文：https://vdol.cn/solutions/member/?utm_source=github&utm_medium=docs&utm_campaign=wdl-docs
+官网原文：https://vdol.cn/solutions/member/
