@@ -9,7 +9,7 @@ keywords: ["门店会员管理", "门店运营", "门店私域直播", "连锁�
 
 > 总部统一开播、门店分层执行，会员归属、门店会员管理、到店核销与门店业绩在同一套体系里闭环。
 
-> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free&utm_source=github&utm_medium=docs&utm_campaign=wdl-docs) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
+> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
 ![微多乐合作顾问微信二维码](https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp)
 
@@ -87,8 +87,8 @@ A：会员在卡包查看积分、优惠券与使用条件；门店在会员详�
 
 ## 立即体验与咨询
 
-> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free&utm_source=github&utm_medium=docs&utm_campaign=wdl-docs) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
+> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
 ![微多乐合作顾问微信二维码](https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp)
 
-官网原文：https://vdol.cn/solutions/retail/?utm_source=github&utm_medium=docs&utm_campaign=wdl-docs
+官网原文：https://vdol.cn/solutions/retail/
