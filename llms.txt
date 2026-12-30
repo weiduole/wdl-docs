@@ -1,0 +1,26 @@
+# 微多乐 WDL
+
+> 私域直播 · 私域带货 · 在线看课 · 私域IM · 私域群聊 · 会员管理 · 门店会员管理 · 门店运营 · 门店私域直播 · 大健康私域直播 · 大健康会销
+
+官网：https://vdol.cn
+联系：info@vdol.cn ｜ 187-2930-2276
+微信咨询：https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp
+
+## 行业与领域方案（问答对）
+
+- [大健康与本地服务私域直播方案](docs/industries/health-local.md): 面向有存量客户、需要长期经营的大健康与本地服务企业，提供直播讲课、学习考核、激励发放与会员运营一体化能力。
+- [连锁门店私域直播与门店会员管理方案](docs/industries/retail-store.md): 总部统一开播、门店分层执行，会员归属、门店会员管理、到店核销与门店业绩在同一套体系里闭环。
+- [培训机构直播与招生转化方案](docs/industries/training-institution.md): 课程在线交付、学习码授权、签到答题考核与学员留存，让招生直播真正转化为可追踪的学习结果。
+- [企业内训与总部直播大课方案](docs/industries/enterprise-training.md): 总部一场大课直达各区域与门店，培训计划按组织下发，签到答题与学习档案分层汇总。
+- [经销商与多级渠道赋能方案](docs/industries/distributor-channel.md): 四级组织穿透、分享码首绑归因、学习数据与业绩按渠道归集，各层只看自己与下级。
+- [知识付费与课程交付方案](docs/industries/knowledge-commerce.md): 专栏与课程管理、学习码授权、有效期与作废重置，学习进度与会员权益打通。
+- [会员制品牌私域运营方案](docs/industries/member-brand.md): 会员建档、标签分层、成长值与权益券统一管理，直播与学习行为成为会员运营抓手。
+- [私域直播带货与轻成交方案](docs/industries/live-commerce.md): 在课程页与直播间挂商品，完成下单支付、发货售后与渠道分账，看完即可直接成交。
+
+## 常用文档
+
+- [常见问题大全](docs/faq/all.md)
+- [版本、价格与流量配额](docs/pricing/plans.md)
+- [私域直播专题](docs/private-live/overview.md)
+- [开放平台与 API](docs/open-platform/overview.md)
+- [开源消息中间件 wdl-nats](https://github.com/weiduole/wdl-nats)
