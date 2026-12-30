@@ -9,7 +9,7 @@ keywords: ["经销商培训直播", "多级渠道培训", "渠道归因", "四�
 
 > 四级组织穿透、分享码首绑归因、学习数据与业绩按渠道归集，各层只看自己与下级。
 
-> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free&utm_source=github&utm_medium=docs&utm_campaign=wdl-docs) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
+> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
 ![微多乐合作顾问微信二维码](https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp)
 
@@ -83,8 +83,8 @@ A：按四步落地：一是明确目标与人群，区分总部内训、经销�
 
 ## 立即体验与咨询
 
-> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free&utm_source=github&utm_medium=docs&utm_campaign=wdl-docs) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
+> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
 ![微多乐合作顾问微信二维码](https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp)
 
-官网原文：https://vdol.cn/solutions/channel/?utm_source=github&utm_medium=docs&utm_campaign=wdl-docs
+官网原文：https://vdol.cn/solutions/channel/
