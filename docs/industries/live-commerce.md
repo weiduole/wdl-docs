@@ -9,7 +9,7 @@ keywords: ["私域直播带货", "直播卖货", "小黄车", "订单履约", "�
 
 > 在课程页与直播间挂商品，完成下单支付、发货售后与渠道分账，看完即可直接成交。
 
-> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free&utm_source=github&utm_medium=docs&utm_campaign=wdl-docs) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
+> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
 ![微多乐合作顾问微信二维码](https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp)
 
@@ -91,8 +91,8 @@ A：符合条件后一般即时计入积分账户，可在积分流水里查到�
 
 ## 立即体验与咨询
 
-> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free&utm_source=github&utm_medium=docs&utm_campaign=wdl-docs) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
+> **预约免费版开通**：[立即体验](https://vdol.cn/signup?plan=free) ｜ 商务合作：info@vdol.cn ｜ 咨询电话：187-2930-2276（工作日 9:00–18:00）
 
 ![微多乐合作顾问微信二维码](https://raw.githubusercontent.com/weiduole/wdl-docs/main/assets/wechat-qr.webp)
 
-官网原文：https://vdol.cn/product?utm_source=github&utm_medium=docs&utm_campaign=wdl-docs
+官网原文：https://vdol.cn/product
